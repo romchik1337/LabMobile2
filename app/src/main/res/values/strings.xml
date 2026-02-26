@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Art Gallery</string>
+    <string name="button_previous">Previous</string>
+    <string name="button_next">Next</string>
+
+    <!-- Artwork titles -->
+    <string name="t1">Bonya</string>
+    <string name="t2">Bonifaciy</string>
+    <string name="t3">Bonik</string>
+    <string name="t4">Bonterer</string>
+    <string name="t5">Frog</string>
+
+    <!-- Authors -->
+    <string name="a1">Vladislav</string>
+    <string name="a2">Vladislav</string>
+    <string name="a3">Roman</string>
+    <string name="a4">Roman</string>
+    <string name="a5">Roman</string>
+
+    <!-- Content descriptions for accessibility -->
+    <string name="cd1">Funny</string>
+    <string name="cd2">Ridiculous</string>
+    <string name="cd3">Super</string>
+    <string name="cd4">Cool</string>
+    <string name="cd5">Shmol</string>
+
+    <!-- Button content descriptions -->
+    <string name="cd_previous">Go to previous artwork</string>
+    <string name="cd_next">Go to next artwork</string>
+    <string name="cd_previous_disabled">No previous artwork available</string>
+    <string name="cd_next_disabled">No next artwork available</string>
+</resources>

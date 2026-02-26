@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Художественная галерея</string>
+    <string name="button_previous">Предыдущий</string>
+    <string name="button_next">Следующий</string>
+
+    <!-- Artwork titles -->
+    <string name="t1">Боня</string>
+    <string name="t2">Бонифаций</string>
+    <string name="t3">Боник</string>
+    <string name="t4">Бонтерьер</string>
+    <string name="t5">Лягушка</string>
+
+    <!-- Authors -->
+    <string name="a1">Владислав</string>
+    <string name="a2">Владислав</string>
+    <string name="a3">Роман</string>
+    <string name="a4">Роман</string>
+    <string name="a5">Роман</string>
+
+    <!-- Content descriptions for accessibility -->
+    <string name="cd1">Смешной</string>
+    <string name="cd2">Забавный</string>
+    <string name="cd3">Классный</string>
+    <string name="cd4">Клевый</string>
+    <string name="cd5">Масенький</string>
+
+    <!-- Button content descriptions -->
+    <string name="cd_previous">Перейти к предыдущему произведению</string>
+    <string name="cd_next">Перейти к следующему произведению</string>
+    <string name="cd_previous_disabled">Предыдущих произведений нет</string>
+    <string name="cd_next_disabled">Следующих произведений нет</string>
+</resources>
